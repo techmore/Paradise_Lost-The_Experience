@@ -92,6 +92,11 @@ const DORE = {
     return "assets/dore/" + encodeURIComponent(file);
   },
 
+  // Small WebP copies for grids. The lightbox still opens the full plate.
+  thumb(file) {
+    return "assets/dore/thumbs/" + encodeURIComponent(file.replace(/\.jpg$/, ".webp"));
+  },
+
   getHeroImage() {
     const hero = this.gallery.find(i => i.file === this.hero) || this.gallery[0];
     return hero;

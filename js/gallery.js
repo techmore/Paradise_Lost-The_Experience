@@ -22,7 +22,7 @@
     let html = '';
     items.forEach((item, idx) => {
       html += '<div class="gallery-item" data-idx="' + idx + '" onclick="openLightbox(\'' + DORE.path(item.file) + '\',\'' + item.label.replace(/'/g, "\\'") + '\',\'' + item.caption.replace(/'/g, "\\'") + '\',\'' + idx + '\')">';
-      html += '<img src="' + DORE.path(item.file) + '" alt="' + item.label + '" loading="lazy">';
+      html += '<img src="' + DORE.thumb(item.file) + '" alt="' + item.label + '" loading="lazy">';
       html += '<div class="gallery-item-overlay">';
       html += '<div class="gallery-item-label">' + item.label + '</div>';
       html += '<div class="gallery-item-caption">' + item.caption + '</div>';
