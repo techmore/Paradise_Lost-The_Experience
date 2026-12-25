@@ -22,7 +22,7 @@ Pushing to `main` runs `.github/workflows/pages.yml`, which publishes the repo r
 | `read.html`, `js/reader.js` | The reader |
 | `data/paradise-lost.json` | Text of the poem used by the reader |
 | `companion.html` | Study companion: guide, themes, structure, historical context |
-| `gallery.html`, `assets/dore/` | Doré illustration gallery and images |
+| `gallery.html`, `assets/dore/` | Doré illustration gallery and images; `assets/dore/thumbs/` holds small WebP copies for the grids |
 | `resources.html` | Outside courses, lectures, texts, and audio |
 | `works.html`, `work.html` | Library hub for other texts; `work.html` is a placeholder detail page |
 | `css/`, `js/` | Stylesheet and scripts |
